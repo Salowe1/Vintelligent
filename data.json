@@ -4,7 +4,50 @@
         "prix": "---",
         "variation": "0%",
         "conseil": "Analyse des flux financiers en cours. Prudence recommandée.",
-        "maj": "30/11/2026 21:07"
+        "maj": "02/12/2026 05:38"
     },
-    "articles": []
+    "articles": [
+        {
+            "titre": "Crédit du Maroc : le bénéfice bondit de 19,1% à fin septembre, porté par la dynamique commerciale",
+            "lien": "https://www.financialafrik.com/2026/12/02/credit-du-maroc-le-benefice-bondit-de-191-a-fin-septembre-porte-par-la-dynamique-commerciale/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Crédit du Maroc confirme la bonne orientation de ses indicateurs financiers. Au terme des neuf premiers mois de 2026, la banque affiche un résultat ne..."
+        },
+        {
+            "titre": "Cameroun : l’audit de Kikot relance le débat sur un investissement d’environ 1,7 milliard USD",
+            "lien": "https://www.financialafrik.com/2026/12/02/cameroun-laudit-de-kikot-relance-le-debat-sur-un-investissement-denviron-17-milliard-usd/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Devant les parlementaires, le ministre camerounais des Finances (Minfi), Louis Paul Motaze, a confirmé sa demande d’audit du barrage hydroélectrique d..."
+        },
+        {
+            "titre": "Warren Buffett, l’oracle d’Omaha, est mort à 96 ans (ses 10 conseils clés)",
+            "lien": "https://www.financialafrik.com/2026/12/01/warren-buffett-loracle-domaha-est-mort-a-96-ans/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Breaking News. L’investisseur américain Warren Buffett, figure tutélaire de la finance mondiale et père de l’un des plus extraordinaires empires finan..."
+        },
+        {
+            "titre": "Choiseul Africa 2026 : la nouvelle géographie des élites économiques africaines",
+            "lien": "https://www.financialafrik.com/2026/12/01/choiseul-africa-2026-la-nouvelle-geographie-des-elites-economiques-africaines/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Avec 22 personnalités distinguées sur les 200 que compte le palmarès Choiseul Africa 2026, la Côte d’Ivoire devance le Nigeria (20), le Maroc (18) et ..."
+        },
+        {
+            "titre": "Maroc : Holmarcom prend officiellement le contrôle de la BMCI et prépare un nouveau pôle bancaire",
+            "lien": "https://www.financialafrik.com/2026/12/01/maroc-holmarcom-prend-officiellement-le-controle-de-la-bmci-et-prepare-un-nouveau-pole-bancaire/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Le paysage bancaire marocain entre dans une nouvelle phase de recomposition. Holmarcom Finance Company (HFC) a officiellement finalisé, le 30 novembre..."
+        },
+        {
+            "titre": "Imad Ghammad élu vice-président de l’Organisation internationale du sucre pour 2027",
+            "lien": "https://www.financialafrik.com/2026/12/01/imad-ghammad-elu-vice-president-de-lorganisation-internationale-du-sucre-pour-2027/",
+            "source": "Financial Afrik",
+            "date": "02/12/2026",
+            "resume": "Le Maroc renforce sa présence dans les instances internationales de l’économie sucrière. Imad Ghammad, directeur général de Cosumar, président de l’As..."
+        }
+    ]
 }
