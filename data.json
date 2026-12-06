@@ -4,7 +4,50 @@
         "prix": "---",
         "variation": "0%",
         "conseil": "Analyse des flux financiers en cours. Prudence recommandée.",
-        "maj": "05/12/2026 17:00"
+        "maj": "06/12/2026 16:58"
     },
-    "articles": []
+    "articles": [
+        {
+            "titre": "France, rénovation de la Maison des Afriques – Lucien Paye : le banquier Ibrahim Magassa appelle la finance africaine à mettre la main à la poche",
+            "lien": "https://www.financialafrik.com/2026/12/06/france-renovation-de-la-maison-des-afriques-lucien-paye-le-banquier-ibrahim-magassa-appelle-la-finance-africaine-a-mettre-la-main-a-la-poche/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "En décidant de rebaptiser la Fondation Lucien Paye « Maison des Afriques – Lucien Paye », la Cité internationale universitaire de Paris a tourné la pa..."
+        },
+        {
+            "titre": "Emigration clandestine : la bataille se gagne sur le terrain économique",
+            "lien": "https://www.financialafrik.com/2026/12/06/emigration-clandestine-la-bataille-se-gagne-sur-le-terrain-economique/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "Pourquoi notre jeunesse prend la mer, et pourquoi la réponse est d&#8217;abord industrielle Par Lansana Gagny Sakho, Secrétaire Général du CAVIE &#124..."
+        },
+        {
+            "titre": "Cameroun : les recettes non pétrolières atteignent 62,6% des objectifs à fin août 2026",
+            "lien": "https://www.financialafrik.com/2026/12/06/cameroun-les-recettes-non-petrolieres-atteignent-626-des-objectifs-a-fin-aout-2026/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "Au 30 août 2026, sur une prévision annuelle de 3.168,5 milliards de FCFA (environ 5,23 milliards USD) le Cameroun avait mobilisé 1.983,5 milliards de ..."
+        },
+        {
+            "titre": "RDC : le régulateur des télécoms « quitte la présidence » et s’offre une nouvelle gouvernance",
+            "lien": "https://www.financialafrik.com/2026/12/06/rdc-le-regulateur-des-telecoms-quitte-la-presidence-et-soffre-une-nouvelle-gouvernance/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "La République démocratique du Congo poursuit la réorganisation de son secteur des télécommunications avec la mise en place des organes dirigeants de l..."
+        },
+        {
+            "titre": "Mozambique : 35 millions USD pour étendre les réseaux mobiles et déployer la 5G dans les capitales provinciales",
+            "lien": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "L’Institut national des communications du Mozambique (INCM), l’autorité de régulation des télécommunications, prévoit d’investir 35 millions de dollar..."
+        },
+        {
+            "titre": "Épouse, famille, ex-préfets, ambassadeurs, directeurs de cabinet : la puissante galaxie de Rodolphe Saadé à la conquête de l’Afrique (Enquête)",
+            "lien": "https://www.financialafrik.com/2026/12/05/epouse-famille-ex-prefets-ambassadeurs-directeurs-de-cabinet-la-puissante-galaxie-de-rodolphe-saade-a-la-conquete-de-lafrique-enquete/",
+            "source": "Financial Afrik",
+            "date": "06/12/2026",
+            "resume": "Maître des mers, Rodolphe Saadé veut désormais jouer dans la cour des grands patrons de médias internationaux. Après avoir constitué en France un empi..."
+        }
+    ]
 }
