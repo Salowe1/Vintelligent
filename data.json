@@ -4,50 +4,50 @@
         "prix": "---",
         "variation": "0%",
         "conseil": "Analyse des flux financiers en cours. Prudence recommandée.",
-        "maj": "19/12/2026 14:00"
+        "maj": "20/12/2026 14:16"
     },
     "articles": [
+        {
+            "titre": "Côte d’Ivoire : le banquier Tidjane Thiam rattrapé par le contentieux de sa nationalité",
+            "lien": "https://www.financialafrik.com/2026/12/20/cote-divoire-le-banquier-tidjane-thiam-rattrape-par-le-contentieux-de-sa-nationalite/",
+            "source": "Financial Afrik",
+            "date": "20/12/2026",
+            "resume": "Après avoir été écarté de la présidentielle d’octobre 2025, l’ancien patron de Credit Suisse voit sa réélection à la tête du PDCI-RDA annulée par la j..."
+        },
+        {
+            "titre": "Microfinance dans l’UEMOA : pourquoi la croissance des bilans masque une érosion structurelle des fonds propres",
+            "lien": "https://www.financialafrik.com/2026/12/20/microfinance-dans-luemoa-pourquoi-la-croissance-des-bilans-masque-une-erosion-structurelle-des-fonds-propres/",
+            "source": "Financial Afrik",
+            "date": "20/12/2026",
+            "resume": "Par Olivier M. Lumenganeso, Founder &#38; Chief Investment Engineer &#8211;OML Partners* Alors que la BCEAO clôture son cycle monétaire de décembre 20..."
+        },
+        {
+            "titre": "CEDEAO : l’ARCC, nouveau passage obligé des acquisitions bancaires",
+            "lien": "https://www.financialafrik.com/2026/12/20/cedeao-larcc-nouveau-passage-oblige-des-acquisitions-bancaires/",
+            "source": "Financial Afrik",
+            "date": "20/12/2026",
+            "resume": "D’Attijariwafa bank à Nedbank en passant par Axian, l’Autorité régionale de la concurrence de la CEDEAO (ARCC) étend son contrôle sur les grandes opér..."
+        },
+        {
+            "titre": "La Guinée change de dimension : le président Mamadi Doumbouya et l’émergence d’une nouvelle diplomatie africaine",
+            "lien": "https://www.financialafrik.com/2026/12/19/la-guinee-change-de-dimension-le-president-mamadi-doumbouya-et-lemergence-dune-nouvelle-diplomatie-africaine/",
+            "source": "Financial Afrik",
+            "date": "20/12/2026",
+            "resume": "En l&#8217;espace de trois jours, Conakry s&#8217;est imposée comme un carrefour de la diplomatie ouest-africaine. Deux chefs d&#8217;État, deux visit..."
+        },
+        {
+            "titre": "RDC : le FMI débloque 755 millions de dollars sur fond de tensions budgétaires",
+            "lien": "https://www.financialafrik.com/2026/12/19/rdc-le-fmi-debloque-755-millions-de-dollars-sur-fond-de-tensions-budgetaires/",
+            "source": "Financial Afrik",
+            "date": "20/12/2026",
+            "resume": "Le ministre congolais des Finances, Doudou Fwamba Likunde Li-Botayi, termine l’année 2026 avec un nouveau soutien du Fonds monétaire international (FM..."
+        },
         {
             "titre": "Côte d’Ivoire : le communicant Ibrahim Kourouma reçoit les honneurs de la République",
             "lien": "https://www.financialafrik.com/2026/12/19/cote-divoire-le-communicant-ibrahim-kourouma-recoit-les-honneurs-de-la-republique/",
             "source": "Financial Afrik",
-            "date": "19/12/2026",
+            "date": "20/12/2026",
             "resume": "Passé du conseil en communication stratégique aux cercles de la présidence ivoirienne, le fondateur de RCG West Africa a été élevé au grade d’officier..."
-        },
-        {
-            "titre": "Banque mondiale : Ajay Banga ouvre la succession de Makhtar Diop à la SFI",
-            "lien": "https://www.financialafrik.com/2026/12/19/banque-mondiale-ajay-banga-ouvre-la-succession-de-makhtar-diop-a-la-sfi/",
-            "source": "Financial Afrik",
-            "date": "19/12/2026",
-            "resume": "Le Sénégalais Makhtar Diop quittera la direction générale de la Société financière internationale (SFI) le 30 juin 2027. Le président du Groupe de la ..."
-        },
-        {
-            "titre": "Dette sénégalaise : les banquiers de Dakar et le poids prépondérant d’Abidjan",
-            "lien": "https://www.financialafrik.com/2026/12/19/dette-senegalaise-les-banquiers-de-dakar-et-le-poids-preponderant-dabidjan/",
-            "source": "Financial Afrik",
-            "date": "19/12/2026",
-            "resume": "Alors que le Sénégal emprunte désormais à plus de 8 % sur le marché régional des titres publics, la cartographie de ses créanciers révèle le poids pré..."
-        },
-        {
-            "titre": "BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain",
-            "lien": "https://www.financialafrik.com/2026/12/19/brvm-apres-30-ans-de-croissance-trois-revolutions-pour-batir-la-bourse-africaine-de-demain/",
-            "source": "Financial Afrik",
-            "date": "19/12/2026",
-            "resume": "Trente ans après sa création, la Bourse régionale des valeurs mobilières (BRVM) entend franchir une nouvelle étape de son développement. L&#8217;insti..."
-        },
-        {
-            "titre": "Cameroun : quatre investisseurs locaux prennent le contrôle de SOSUCAM",
-            "lien": "https://www.financialafrik.com/2026/12/19/cameroun-quatre-investisseurs-locaux-prennent-le-controle-de-sosucam/",
-            "source": "Financial Afrik",
-            "date": "19/12/2026",
-            "resume": "Quatre mois après la signature d’un accord de cession et au terme de négociations délicates avec Yaoundé, le groupe français Castel se désengage de la..."
-        },
-        {
-            "titre": "Trente ans de la BRVM : cap sur un marché des capitaux plus profond et inclusif",
-            "lien": "https://www.financialafrik.com/2026/12/18/trente-ans-de-la-brvm-cap-sur-un-marche-des-capitaux-plus-profond-et-inclusif/",
-            "source": "Financial Afrik",
-            "date": "19/12/2026",
-            "resume": "Réunis à Abidjan à l&#039;occasion du trentième anniversaire de la Bourse Régionale des Valeurs Mobilières (BRVM), créée le 18 décembre 1996, les acte..."
         }
     ]
 }
